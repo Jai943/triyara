@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triyara by Mani &amp; Nandu</title>
+<meta name="claude:search" content="A website preview for Triyara, an online saree shop run by two co-sisters in Visakhapatnam. Visitors browse handloom and fancy saree collections with prices, read the brand story, and order through WhatsApp. Teal, lavender and gold boutique look with English and Telugu.">
+<meta name="description" content="Triyara by Mani & Nandu: pure handloom Mangalagiri pattu, Pochampally, Ikkat, crepe and fancy sarees from Visakhapatnam. Limited stock in every design. Order on WhatsApp, shipped across India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;600;700&family=Noto+Sans+Telugu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#fbf8fd,#0d1a1c);--ink:light-dark(#1c1a22,#eef2f1);--soft:light-dark(#5b5664,#b9c6c4);
+--teal:#0f5960;--teal2:light-dark(#0f5960,#1d7a82);--lav:light-dark(#efe7f7,#1a2b2e);--line:light-dark(#e2d8ec,#24393c);
+--gold:#c9973a;--mag:light-dark(#b3246b,#ef6fa9);--card:light-dark(#fff,#132427)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Mulish,"Noto Sans Telugu",system-ui,sans-serif;overflow-x:clip}
+body.te{font-family:"Noto Sans Telugu",Mulish,system-ui,sans-serif}
+h1,h2,h3{font-family:Marcellus,"Noto Sans Telugu",Georgia,serif;font-weight:400;line-height:1.1;margin:0 0 .4em}
+h1{font-size:clamp(34px,5.4vw,52px)}h2{font-size:clamp(28px,4vw,40px)}h3{font-size:20px}
+p{margin:0 0 1em}a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+img{display:block;max-width:100%}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px}
+.btn:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wa{background:#1fa855;color:#fff}.wa:hover{background:#178a45}
+.ghost{border-color:currentColor;background:transparent;color:inherit}
+.wa svg{width:20px;height:20px;fill:currentColor;flex:none}
+/* header */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:14px;min-height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-inline-end:auto}
+.brand img{width:40px;height:40px;border-radius:50%}
+.brand b{font-family:Marcellus,serif;font-weight:400;font-size:22px;letter-spacing:.04em}
+nav.links{display:flex;gap:18px;font-weight:600;font-size:15px}
+nav.links a{text-decoration:none;color:var(--soft)}nav.links a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{border:0;background:none;color:var(--soft);font:600 14px Mulish,"Noto Sans Telugu",sans-serif;min-height:40px;min-width:48px;padding:0 12px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--teal);color:#fff}
+@media(max-width:860px){nav.links{display:none}}
+/* hero */
+.hero{background:var(--teal);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:36px;align-items:center;padding-block:48px 56px}
+.hero p.lead{font-size:18px;color:#d8ecea;max-width:34em}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.12);border-radius:999px;padding:4px 14px;font-size:14px;margin-bottom:18px}
+.hero .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:10px}
+.hero figure{margin:0;position:relative}
+.hero figure img{border-radius:18px;width:100%;aspect-ratio:16/9;object-fit:cover;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.hero figure figcaption{position:absolute;left:14px;bottom:14px;background:rgba(15,89,96,.88);padding:6px 14px;border-radius:999px;font-size:14px}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr;padding-block:32px 40px}.hero figure{order:-1}}
+/* facts strip */
+.facts{background:var(--lav);border-bottom:1px solid var(--line)}
+.facts ul{list-style:none;margin:0;padding:18px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.facts li{display:flex;flex-direction:column;font-size:14px;color:var(--soft)}
+.facts li b{font-size:17px;color:var(--ink)}
+@media(max-width:760px){.facts ul{grid-template-columns:repeat(2,minmax(0,1fr))}}
+section{padding:64px 0}
+.kicker{color:var(--mag);font-weight:700;margin-bottom:6px}
+.sub{color:var(--soft);max-width:44em}
+/* featured */
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.fcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px;display:flex;flex-direction:column}
+.fcard .price{font-family:Marcellus,serif;font-size:30px;color:var(--teal2);margin:6px 0 2px}
+.fcard .note{font-size:14px;color:var(--soft)}
+.fcard ul{padding-inline-start:18px;margin:12px 0 16px;color:var(--soft);font-size:15px}
+.fcard .btn{margin-top:auto;align-self:flex-start}
+@media(max-width:900px){.feat{grid-template-columns:1fr}}
+/* gallery */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0 18px}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;min-height:44px;padding:0 16px;font:600 15px Mulish,"Noto Sans Telugu",sans-serif;cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+.item img{width:100%;aspect-ratio:2/3;object-fit:cover}
+.item div{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.item h3{font-size:16px;font-family:Mulish,"Noto Sans Telugu",sans-serif;font-weight:700;margin:0}
+.item small{color:var(--soft)}
+.item a{margin-top:auto;font-size:14px;font-weight:700;color:#178a45;text-decoration:none;min-height:36px;display:flex;align-items:center}
+.small{font-size:13px;color:var(--soft);margin-top:14px}
+/* how to order */
+.how{background:var(--lav)}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px;counter-reset:s}
+.steps li{list-style:none;background:var(--card);border-radius:16px;padding:20px;border:1px solid var(--line);counter-increment:s}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--gold);color:#1c1a22;font-weight:700;margin-bottom:12px}
+.steps{padding:0}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+/* story */
+.story .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.story img{border-radius:18px;width:100%}
+.story blockquote{margin:18px 0 0;padding:16px 20px;border-inline-start:4px solid var(--gold);background:var(--lav);border-radius:0 12px 12px 0;font-size:17px}
+@media(max-width:820px){.story .wrap{grid-template-columns:1fr}}
+/* promise + care */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:26px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px}
+.box ul{margin:0;padding-inline-start:20px}
+.box li{margin-bottom:8px}
+@media(max-width:820px){.two{grid-template-columns:1fr}}
+.quotes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:22px}
+.quotes figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px}
+.quotes figcaption{color:var(--soft);font-size:14px;margin-top:8px}
+@media(max-width:700px){.quotes{grid-template-columns:1fr}}
+/* contact */
+.contact{background:var(--teal);color:#fff}
+.contact .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.contact p{color:#d8ecea;margin:0}
+.contact .num{font-size:22px;font-weight:700;color:#fff}
+footer{padding:26px 0 90px;color:var(--soft);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between}
+/* floating wa */
+.float{position:fixed;right:16px;bottom:16px;z-index:6;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+@media(min-width:900px){.float{display:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><img src="img/logo.jpg" alt="Triyara logo"><b>TRIYARA</b></a>
+    <nav class="links">
+      <a href="#collections" data-t="navCol">Collections</a>
+      <a href="#order" data-t="navOrder">How to order</a>
+      <a href="#story" data-t="navStory">Our story</a>
+      <a href="#care" data-t="navCare">Saree care</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button id="lang-en" aria-pressed="true">EN</button>
+      <button id="lang-te" aria-pressed="false">తెలుగు</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div>
+      <span class="tag" data-t="tag">Online saree boutique · Visakhapatnam</span>
+      <h1 data-t="h1">Pure handloom sarees, picked by two sisters</h1>
+      <p class="lead" data-t="lead">Mangalagiri pattu, Pochampally, Ikkat, crepe and fancy sarees in limited stock. Only four or five pieces of each design, at prices that are fair for the quality.</p>
+      <div class="cta">
+        <a class="btn wa" href="https://wa.me/918790636662?text=Hi%20Triyara%2C%20I%20would%20like%20to%20see%20your%20latest%20sarees" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg><span data-t="ctaWa">Order on WhatsApp</span></a>
+        <a class="btn ghost" href="#collections" data-t="ctaSee">See the collections</a>
+      </div>
+    </div>
+    <figure>
+      <img src="img/founders.jpg" alt="Mani and Nandu, the founders of Triyara, wearing handloom sarees">
+      <figcaption data-t="cap">Mani &amp; Nandu, founders</figcaption>
+    </figure>
+  </div>
+</section>
+
+<div class="facts">
+  <ul class="wrap">
+    <li><b data-t="f1b">Pure handloom</b><span data-t="f1">Mangalagiri pattu, sourced at the looms</span></li>
+    <li><b data-t="f2b">4–5 pieces a design</b><span data-t="f2">No bulk stock, ever</span></li>
+    <li><b data-t="f3b">All over India</b><span data-t="f3">Shipping from ₹100</span></li>
+    <li><b data-t="f4b">Open photos</b><span data-t="f4">Ask and we send close-ups</span></li>
+  </ul>
+</div>
+
+<section id="featured">
+  <div class="wrap">
+    <p class="kicker" data-t="k1">From our latest videos</p>
+    <h2 data-t="h2feat">What customers ask about most</h2>
+    <p class="sub" data-t="subFeat">Prices as quoted in our YouTube videos. Stock moves fast, so please confirm on WhatsApp before you pay.</p>
+    <div class="feat" id="feat"></div>
+  </div>
+</section>
+
+<section id="collections" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker" data-t="k2">The collection</p>
+    <h2 data-t="h2col">Every saree here was in a Triyara video</h2>
+    <p class="sub" data-t="subCol">Tap “Ask on WhatsApp” and the saree’s name goes with your message, so we know exactly which one you mean.</p>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+    <p class="small" data-t="soldNote">Some designs may already be sold out. We restock with new designs, never repeats.</p>
+  </div>
+</section>
+
+<section class="how" id="order">
+  <div class="wrap">
+    <p class="kicker" data-t="k3">Simple ordering</p>
+    <h2 data-t="h2how">How to order</h2>
+    <ol class="steps">
+      <li><h3 data-t="s1h">Pick a saree</h3><p data-t="s1">Browse here or on our YouTube. Take a screenshot of the one you like.</p></li>
+      <li><h3 data-t="s2h">Send it on WhatsApp</h3><p data-t="s2">Message 87906 36662 with the screenshot or the saree’s name.</p></li>
+      <li><h3 data-t="s3h">We confirm stock</h3><p data-t="s3">We check availability and can send open photos of the saree and blouse.</p></li>
+      <li><h3 data-t="s4h">We ship it to you</h3><p data-t="s4">Shipping is ₹100 in Andhra Pradesh and Telangana and ₹120 to other states.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="story" id="story">
+  <div class="wrap">
+    <img src="img/banner.jpg" alt="Triyara banner with Mani and Nandu">
+    <div>
+      <p class="kicker" data-t="k4">Our story</p>
+      <h2 data-t="h2story">Two sisters, one dream</h2>
+      <p data-t="st1">We are Nandu and Mani, co-sisters from Vizag. After years of looking after family, we decided it was time to make room for a dream of our own: bringing beautiful Indian sarees closer to you.</p>
+      <p data-t="st2">We travel to weaving centres like Mangalagiri and Pochampally, see the work on the looms, and have our designs made in small lots, so you get real handloom at an honest price.</p>
+      <blockquote data-t="st3">Tri-yara means three daughters-in-law in one frame: Nandu, Mani and our late mother-in-law, whose blessings we started with.</blockquote>
+    </div>
+  </div>
+</section>
+
+<section id="care" style="padding-top:0">
+  <div class="wrap">
+    <p class="kicker" data-t="k5">Why Triyara</p>
+    <h2 data-t="h2why">Our promise, and how to care for your saree</h2>
+    <div class="two">
+      <div class="box">
+        <h3 data-t="pH">Our promise</h3>
+        <ul>
+          <li data-t="p1">We never compromise on quality. Every rupee you spend should feel worth it.</li>
+          <li data-t="p2">Limited stock in every design, so your saree stays special.</li>
+          <li data-t="p3">Running blouse with most sarees. We show the pallu and blouse clearly in every video.</li>
+          <li data-t="p4">Questions before you buy? Ask for open photos on WhatsApp.</li>
+        </ul>
+      </div>
+      <div class="box">
+        <h3 data-t="cH">Saree care</h3>
+        <ul>
+          <li data-t="c1">Hand wash with a mild shampoo.</li>
+          <li data-t="c2">No washing machine, please. Spinning damages the weave.</li>
+          <li data-t="c3">Dry in the shade, not in direct sunlight, to keep the colours bright.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="quotes">
+      <figure><p>“We received a saree today. It was a nice saree with a perfect colour combination that was shown, and quality also up to mark. We will keep shopping, thank you Triyara.”</p><figcaption data-t="q">A customer, in a YouTube comment</figcaption></figure>
+      <figure><p>“Superb quality and collection.”</p><figcaption data-t="q">A customer, in a YouTube comment</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <div>
+      <h2 data-t="h2c">Found a saree you love?</h2>
+      <p data-t="cP">Message us on WhatsApp. We reply with stock, photos and the total with shipping.</p>
+      <p class="num">+91 87906 36662</p>
+    </div>
+    <div class="cta" style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn wa" href="https://wa.me/918790636662" target="_blank" rel="noopener" data-t="ctaWa2">Chat on WhatsApp</a>
+      <a class="btn ghost" href="https://www.youtube.com/@TRIYARAMN" target="_blank" rel="noopener" data-t="ctaYt">Watch on YouTube</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Triyara by Mani &amp; Nandu · Visakhapatnam</span>
+    <span><a href="https://www.youtube.com/@TRIYARAMN" target="_blank" rel="noopener">YouTube</a> · <a href="https://www.instagram.com/triyara_mn/" target="_blank" rel="noopener">Instagram</a></span>
+  </div>
+</footer>
+
+<a class="btn wa float" href="https://wa.me/918790636662" target="_blank" rel="noopener" aria-label="Order on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg><span data-t="ctaFloat">WhatsApp</span></a>
+
+<script>
+{
+const WA='https://wa.me/918790636662?text=';
+const featured=[
+ {en:['Mangalagiri pattu, pure handloom','₹2,000 – ₹3,000','Plus shipping',['Woven to our order at Mangalagiri','Running blouse, matching pallu','Hand-painted designs from ₹2,300','Kanchi-style border at ₹3,000']],
+  te:['మంగళగిరి పట్టు, ప్యూర్ హ్యాండ్లూమ్','₹2,000 – ₹3,000','షిప్పింగ్ అదనం',['మంగళగిరిలో మా కోసం నేయించినవి','రన్నింగ్ బ్లౌజ్, మ్యాచింగ్ పల్లు','హ్యాండ్ పెయింట్ డిజైన్లు ₹2,300 నుంచి','కంచి స్టైల్ బార్డర్ ₹3,000']]},
+ {en:['Semi Mysore crepe','₹1,100','With blouse, plus shipping',['Soft, smooth drape for all-day wear','Kalamkari blouse with kantha work','Six colours in the first stock']],
+  te:['సెమీ మైసూర్ క్రేప్','₹1,100','బ్లౌజ్‌తో, షిప్పింగ్ అదనం',['రోజంతా సౌకర్యంగా కట్టుకోవచ్చు','కాంతా వర్క్‌తో కలంకారి బ్లౌజ్','మొదటి స్టాక్‌లో ఆరు రంగులు']]},
+ {en:['Ikkat cotton','From ₹1,000','Plus shipping',['Easy for office and daily wear','Bold black and colour combinations','Pure handloom cotton']],
+  te:['ఇక్కత్ కాటన్','₹1,000 నుంచి','షిప్పింగ్ అదనం',['ఆఫీస్‌కి, రోజువారీకి సులువు','బ్లాక్, రంగుల కాంబినేషన్లు','ప్యూర్ హ్యాండ్లూమ్ కాటన్']]}
+];
+const items=[
+ ['gap-border-pattu','Mangalagiri gap-border pattu','మంగళగిరి గ్యాప్ బోర్డర్ పట్టు','silk'],
+ ['handpainted-mangalagiri','Hand-painted Mangalagiri','హ్యాండ్ పెయింట్ మంగళగిరి','silk'],
+ ['mangalagiri-checks','Mangalagiri royal blue checks','మంగళగిరి రాయల్ బ్లూ చెక్స్','silk'],
+ ['mangalagiri-pattu','Mangalagiri pattu, floral border','మంగళగిరి పట్టు, పూల బోర్డర్','silk'],
+ ['pochampally-silk','Pochampally silk','పోచంపల్లి సిల్క్','silk'],
+ ['mangalari','Mangalari saree','మంగళారి చీర','silk'],
+ ['digital-print','Mangalagiri digital print','మంగళగిరి డిజిటల్ ప్రింట్','cotton'],
+ ['mercerized-cotton','Mercerized cotton','మెర్సరైజ్డ్ కాటన్','cotton'],
+ ['jamdani','Jamdani','జామ్దానీ','fancy'],
+ ['crape-silk','Crepe silk','క్రేప్ సిల్క్','fancy'],
+ ['georgette-dola','Georgette & Dola silk','జార్జెట్ & డోలా సిల్క్','fancy'],
+ ['black-partywear','Black party wear','బ్లాక్ పార్టీ వేర్','fancy']
+];
+const cats={all:['All','అన్నీ'],silk:['Handloom silk','హ్యాండ్లూమ్ సిల్క్'],cotton:['Cotton','కాటన్'],fancy:['Fancy & party wear','ఫ్యాన్సీ & పార్టీ వేర్']};
+const T={te:{
+ navCol:'కలెక్షన్స్',navOrder:'ఆర్డర్ ఎలా',navStory:'మా కథ',navCare:'చీర సంరక్షణ',
+ tag:'ఆన్‌లైన్ చీరల బొటీక్ · విశాఖపట్నం',h1:'ఇద్దరు అక్కాచెల్లెళ్లు ఎంచుకున్న ప్యూర్ హ్యాండ్లూమ్ చీరలు',
+ lead:'మంగళగిరి పట్టు, పోచంపల్లి, ఇక్కత్, క్రేప్, ఫ్యాన్సీ చీరలు, లిమిటెడ్ స్టాక్‌లో. ఒక్కో డిజైన్ నాలుగైదు పీసులే, క్వాలిటీకి తగ్గ ధరలో.',
+ ctaWa:'వాట్సాప్‌లో ఆర్డర్ చేయండి',ctaSee:'కలెక్షన్స్ చూడండి',cap:'మణి & నందు, వ్యవస్థాపకులు',
+ f1b:'ప్యూర్ హ్యాండ్లూమ్',f1:'మగ్గాల దగ్గరే ఎంచుకున్న మంగళగిరి పట్టు',f2b:'డిజైన్‌కి 4–5 పీసులు',f2:'బల్క్ స్టాక్ ఉండదు',f3b:'ఇండియా అంతటా',f3:'షిప్పింగ్ ₹100 నుంచి',f4b:'ఓపెన్ ఫొటోలు',f4:'అడిగితే క్లోజప్ ఫొటోలు పంపుతాం',
+ k1:'మా తాజా వీడియోల నుంచి',h2feat:'కస్టమర్లు ఎక్కువగా అడిగేవి',subFeat:'ధరలు మా యూట్యూబ్ వీడియోల్లో చెప్పినవి. స్టాక్ త్వరగా అయిపోతుంది, పే చేసే ముందు వాట్సాప్‌లో కన్ఫర్మ్ చేసుకోండి.',
+ k2:'కలెక్షన్',h2col:'ఇక్కడ ప్రతి చీర త్రియారా వీడియోలో వచ్చినదే',subCol:'“వాట్సాప్‌లో అడగండి” నొక్కితే చీర పేరు మీ మెసేజ్‌తో వస్తుంది, మీరు ఏది అడుగుతున్నారో మాకు తెలుస్తుంది.',
+ soldNote:'కొన్ని డిజైన్లు ఇప్పటికే అయిపోయి ఉండొచ్చు. కొత్త డిజైన్లతో రీస్టాక్ చేస్తాం, రిపీట్ చేయం.',
+ k3:'సులువైన ఆర్డర్',h2how:'ఆర్డర్ ఎలా చేయాలి',s1h:'చీర ఎంచుకోండి',s1:'ఇక్కడ లేదా మా యూట్యూబ్‌లో చూసి, నచ్చిన చీర స్క్రీన్‌షాట్ తీసుకోండి.',
+ s2h:'వాట్సాప్‌లో పంపండి',s2:'స్క్రీన్‌షాట్ లేదా చీర పేరుతో 87906 36662 కి మెసేజ్ చేయండి.',s3h:'స్టాక్ కన్ఫర్మ్ చేస్తాం',s3:'అవైలబిలిటీ చెక్ చేసి, చీర, బ్లౌజ్ ఓపెన్ ఫొటోలు కూడా పంపుతాం.',
+ s4h:'మీ ఇంటికి పంపుతాం',s4:'ఆంధ్రప్రదేశ్, తెలంగాణలో షిప్పింగ్ ₹100, ఇతర రాష్ట్రాలకు ₹120.',
+ k4:'మా కథ',h2story:'ఇద్దరు అక్కాచెల్లెళ్లు, ఒకే కల',st1:'మేము నందు, మణి, వైజాగ్‌కి చెందిన కో-సిస్టర్స్. కుటుంబ బాధ్యతలు తీర్చుకున్నాక, మా కలకి కొంత సమయం ఇవ్వాలనుకున్నాం: అందమైన భారతీయ చీరలను మీకు దగ్గర చేయడం.',
+ st2:'మంగళగిరి, పోచంపల్లి లాంటి నేత కేంద్రాలకు వెళ్లి, మగ్గాలపై పని చూసి, మా డిజైన్లను చిన్న లాట్లలో నేయిస్తాం. అందుకే నిజమైన హ్యాండ్లూమ్ నిజాయితీ ధరలో.',
+ st3:'త్రియారా అంటే ఒకే ఫ్రేమ్‌లో ముగ్గురు కోడళ్లు: నందు, మణి, మా అత్తయ్యగారు. ఆవిడ ఆశీస్సులతోనే మొదలుపెట్టాం.',
+ k5:'త్రియారా ఎందుకు',h2why:'మా మాట, మీ చీర సంరక్షణ',pH:'మా మాట',p1:'క్వాలిటీలో రాజీ పడం. మీరు పెట్టే ప్రతి రూపాయికి సంతృప్తి ఉండాలి.',p2:'ప్రతి డిజైన్ లిమిటెడ్ స్టాక్, మీ చీర ప్రత్యేకంగా ఉంటుంది.',p3:'చాలా చీరలకు రన్నింగ్ బ్లౌజ్. ప్రతి వీడియోలో పల్లు, బ్లౌజ్ క్లియర్‌గా చూపిస్తాం.',p4:'కొనే ముందు సందేహాలా? వాట్సాప్‌లో ఓపెన్ ఫొటోలు అడగండి.',
+ cH:'చీర సంరక్షణ',c1:'మైల్డ్ షాంపూతో చేతితో ఉతకండి.',c2:'వాషింగ్ మెషీన్ వద్దు. తిప్పడం వల్ల నేత పాడవుతుంది.',c3:'రంగులు నిలవాలంటే నీడలో ఆరబెట్టండి, ఎండలో కాదు.',
+ q:'యూట్యూబ్ కామెంట్‌లో ఒక కస్టమర్',h2c:'నచ్చిన చీర దొరికిందా?',cP:'వాట్సాప్‌లో మెసేజ్ చేయండి. స్టాక్, ఫొటోలు, షిప్పింగ్‌తో మొత్తం ధర చెప్తాం.',ctaWa2:'వాట్సాప్‌లో చాట్ చేయండి',ctaYt:'యూట్యూబ్‌లో చూడండి',ctaFloat:'వాట్సాప్'}};
+const EN={};document.querySelectorAll('[data-t]').forEach(e=>EN[e.dataset.t]=e.textContent);
+let lang='en',cat='all';
+try{lang=localStorage.getItem('triyara-lang')||'en'}catch(e){}
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function render(){
+  const i=lang==='te'?1:0;
+  document.getElementById('feat').innerHTML=featured.map(f=>{const [n,p,note,l]=f[lang];return `<div class="fcard"><h3>${esc(n)}</h3><div class="price">${esc(p)}</div><div class="note">${esc(note)}</div><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn wa" href="${WA+encodeURIComponent('Hi Triyara, I am interested in: '+f.en[0])}" target="_blank" rel="noopener">${lang==='te'?'వాట్సాప్‌లో అడగండి':'Ask on WhatsApp'}</a></div>`}).join('');
+  document.getElementById('filters').innerHTML=Object.entries(cats).map(([k,v])=>`<button data-c="${k}" aria-pressed="${k===cat}">${esc(v[i])}</button>`).join('');
+  document.getElementById('grid').innerHTML=items.filter(x=>cat==='all'||x[3]===cat).map(x=>`<article class="item"><img src="img/${x[0]}.jpg" alt="${esc(x[1])}" loading="lazy"><div><h3>${esc(lang==='te'?x[2]:x[1])}</h3><small>${esc(cats[x[3]][i])}</small><a href="${WA+encodeURIComponent('Hi Triyara, is this saree available? '+x[1])}" target="_blank" rel="noopener">${lang==='te'?'వాట్సాప్‌లో అడగండి →':'Ask on WhatsApp →'}</a></div></article>`).join('');
+}
+function setLang(l){
+  lang=l;document.documentElement.lang=l;document.body.classList.toggle('te',l==='te');
+  document.querySelectorAll('[data-t]').forEach(e=>{const k=e.dataset.t;e.textContent=(l==='te'&&T.te[k])||EN[k]});
+  document.getElementById('lang-en').setAttribute('aria-pressed',l==='en');
+  document.getElementById('lang-te').setAttribute('aria-pressed',l==='te');
+  try{localStorage.setItem('triyara-lang',l)}catch(e){}
+  render();
+}
+document.getElementById('lang-en').addEventListener('click',()=>setLang('en'));
+document.getElementById('lang-te').addEventListener('click',()=>setLang('te'));
+document.getElementById('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;render()});
+setLang(lang);
+}
+</script>
+</body>
+</html>
