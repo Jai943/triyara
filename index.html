@@ -4,6 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Triyara by Mani &amp; Nandu</title>
+<meta property="og:title" content="Triyara by Mani &amp; Nandu">
+<meta property="og:description" content="Pure handloom sarees from Visakhapatnam. Order on WhatsApp.">
+<meta property="og:image" content="https://jai943.github.io/triyara/img/banner.jpg">
+<meta property="og:url" content="https://jai943.github.io/triyara/">
 <meta name="claude:search" content="A website preview for Triyara, an online saree shop run by two co-sisters in Visakhapatnam. Visitors browse handloom and fancy saree collections with prices, read the brand story, and order through WhatsApp. Teal, lavender and gold boutique look with English and Telugu.">
 <meta name="description" content="Triyara by Mani & Nandu: pure handloom Mangalagiri pattu, Pochampally, Ikkat, crepe and fancy sarees from Visakhapatnam. Limited stock in every design. Order on WhatsApp, shipped across India.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -312,7 +316,7 @@ function render(){
   const i=lang==='te'?1:0;
   document.getElementById('feat').innerHTML=featured.map(f=>{const [n,p,note,l]=f[lang];return `<div class="fcard"><h3>${esc(n)}</h3><div class="price">${esc(p)}</div><div class="note">${esc(note)}</div><ul>${l.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn wa" href="${WA+encodeURIComponent('Hi Triyara, I am interested in: '+f.en[0])}" target="_blank" rel="noopener">${lang==='te'?'వాట్సాప్‌లో అడగండి':'Ask on WhatsApp'}</a></div>`}).join('');
   document.getElementById('filters').innerHTML=Object.entries(cats).map(([k,v])=>`<button data-c="${k}" aria-pressed="${k===cat}">${esc(v[i])}</button>`).join('');
-  document.getElementById('grid').innerHTML=items.filter(x=>cat==='all'||x[3]===cat).map(x=>`<article class="item"><img src="img/${x[0]}.jpg" alt="${esc(x[1])}" loading="lazy"><div><h3>${esc(lang==='te'?x[2]:x[1])}</h3><small>${esc(cats[x[3]][i])}</small><a href="${WA+encodeURIComponent('Hi Triyara, is this saree available? '+x[1])}" target="_blank" rel="noopener">${lang==='te'?'వాట్సాప్‌లో అడగండి →':'Ask on WhatsApp →'}</a></div></article>`).join('');
+  document.getElementById('grid').innerHTML=items.filter(x=>cat==='all'||x[3]===cat).map(x=>`<article class="item"><img src="img/${x[0]}.jpg" alt="${esc(x[1])}" loading="lazy"><div><h3>${esc(lang==='te'?x[2]:x[1])}</h3><small>${esc(cats[x[3]][i])}</small><a href="${WA+encodeURIComponent('Hi Triyara, is this saree available? '+x[1]+'\n'+new URL('s/'+x[0]+'.html',location.href).href)}" target="_blank" rel="noopener">${lang==='te'?'వాట్సాప్‌లో అడగండి →':'Ask on WhatsApp →'}</a></div></article>`).join('');
 }
 function setLang(l){
   lang=l;document.documentElement.lang=l;document.body.classList.toggle('te',l==='te');
